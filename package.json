@@ -1,0 +1,13 @@
+{
+  "name": "alokdalok-hide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "알록달록 숨바꼭질 - 전자칠판 모드와 크롬북 함께 모드",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
